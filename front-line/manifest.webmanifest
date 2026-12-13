@@ -1,0 +1,15 @@
+{
+  "name": "Front Line",
+  "short_name": "Front Line",
+  "description": "A QUIN X Games tower defense demo",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1b1f0c",
+  "theme_color": "#3d4520",
+  "icons": [
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
